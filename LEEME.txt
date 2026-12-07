@@ -1,0 +1,76 @@
+PRANX HACKER SIMULATOR — VERSIÓN ESCRITORIO OFFLINE
+====================================================
+
+QUÉ ES
+------
+Es el simulador de hacker de Pranx funcionando como un programa de
+escritorio, en una ventana propia. No abre el navegador, no arranca un
+servidor web y no necesita Wi-Fi ni Internet.
+
+CÓMO ABRIRLO
+------------
+Opción 1: doble clic en "PranxHacker.desktop".
+Opción 2: doble clic en "iniciar.sh".
+Opción 3: abrir una terminal aquí y ejecutar:
+
+    ./iniciar.sh
+
+También puedes ejecutarlo directamente con:
+
+    python3 PranxHacker.py
+
+En este equipo ya están instalados Python y el motor gráfico necesario,
+así que no hay que instalar nada.
+
+ATAJOS
+------
+F11       Pantalla completa
+Ctrl+`    Mostrar u ocultar la terminal
+Ctrl+Q    Salir
+
+QUÉ HACE
+--------
+- Escribe con el teclado para simular que estás hackeando.
+- Abre los programas con los iconos de la derecha o con los números 0-9.
+- Arrastra las ventanas con el ratón.
+- La cámara de vigilancia es una animación local (ya no usa YouTube).
+- Las ventanas y animaciones llevan marcos y detalles en rojo.
+- Incluye una terminal real integrada, con el mismo estilo verde y negro,
+  con detalles en rojo.
+- Todo funciona sin conexión.
+
+TERMINAL INTEGRADA
+------------------
+Pulsa el botón ">_ Terminal" de la barra inferior o la combinación Ctrl+`.
+Se abre un panel en la parte de abajo con una sesión real de bash, usando
+la estética verde y negra del simulador con detalles rojos. Puedes escribir
+comandos normales: ls, cd, python3, etc. Haz clic dentro del panel para
+escribir en él.
+
+El botón "×" de la barra verde solo oculta la terminal: la sesión sigue
+abierta y puedes volver a mostrarla cuando quieras. Al cerrar el programa
+la terminal se cierra también.
+
+La terminal usa el programa "xterm", que ya viene instalado en este equipo.
+Si algún día no estuviera, el panel lo indicará y el resto del simulador
+seguirá funcionando igual.
+
+CARPETA
+-------
+PranxHacker/
+├── PranxHacker.py       Programa principal
+├── iniciar.sh           Lanzador
+├── PranxHacker.desktop  Acceso directo
+├── icon.png             Icono
+├── web/                 HTML, CSS, JS, imágenes y sonidos
+└── datos/               Datos internos del motor (se crea al ejecutar)
+
+Si quieres llevarlo a otro ordenador Linux, copia la carpeta completa.
+Ese otro equipo necesitará Python 3 y PyQt6 WebEngine instalados.
+
+FONDO DE PANTALLA
+-----------------
+El fondo actual es el archivo "123.png" que está en esta misma carpeta.
+Si quieres cambiarlo, sustituye "123.png" por otra imagen con ese mismo
+nombre (mejor formato PNG o JPG y tamaño 1920x1080 o similar).
+El fondo se ajusta automáticamente al tamaño de la ventana.

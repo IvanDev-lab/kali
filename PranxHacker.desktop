@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Pranx Hacker Simulator
+Comment=Simulador de hacker offline
+Exec=/home/ivan/PranxHacker/iniciar.sh
+Path=/home/ivan/PranxHacker
+Icon=/home/ivan/PranxHacker/icon.png
+Terminal=false
+Categories=Game;Simulation;
+StartupNotify=true
